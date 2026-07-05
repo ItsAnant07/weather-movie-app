@@ -1,0 +1,161 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background-image: url("antonio_cansino-cinema-5069314_1920.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.container{
+    width:90%;
+    max-width:890px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+    
+    background:rgba(17, 14, 14, 0.1);
+
+    backdrop-filter:blur(1px);
+
+    -webkit-backdrop-filter:blur(5px);
+}
+
+
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:white;
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.search-box input{
+    flex:1;
+    padding:12px;
+    font-size:16px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.search-box button{
+    padding:12px 20px;
+    background:#007bff;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.search-box button:hover{
+    background:#0056b3;
+}
+
+.popular{
+    margin-bottom:30px;
+}
+
+.popular h2{
+    margin-bottom:15px;
+    color:white;
+}
+
+.movie-list{
+    display:flex;
+    gap:15px;
+    overflow-x:auto;
+    padding-bottom:10px;
+}
+
+.movie-item{
+    min-width:150px;
+    text-align:center;
+    cursor:pointer;
+}
+
+.movie-item img{
+    width:150px;
+    height:220px;
+    object-fit:cover;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+.movie-item p{
+    color: white;
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+.movie-item:hover{
+    transform:scale(1.03);
+    transition:0.3s;
+}
+
+.movie-card{
+    display:flex;
+    gap:20px;
+    margin-top:20px;
+    border:1px solid #ddd;
+    padding:20px;
+    border-radius:10px;
+    background:#fafafa;
+}
+
+.movie-card img{
+    width:250px;
+    border-radius:5px;
+}
+
+.info{
+    flex:1;
+}
+
+.info h2{
+    margin-bottom:10px;
+}
+
+.rating{
+    display:inline-block;
+    background:gold;
+    padding:5px 10px;
+    border-radius:5px;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+.info p{
+    margin:8px 0;
+    line-height:1.5;
+}
+
+@media(max-width:768px){
+
+    .search-box{
+        flex-direction:column;
+    }
+
+    .movie-card{
+        flex-direction:column;
+    }
+
+    .movie-card img{
+        width:100%;
+    }
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Movie Search App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Movie Search App</h1>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="movie"
+                placeholder="Search your favorite movie">
+
+            <button onclick="searchMovie()">
+                Search
+            </button>
+
+        </div>
+        <div class="popular">
+
+            <h2>Popular Movies</h2>
+
+            <div class="movie-list">
+
+                <!-- Interstellar -->
+                <div class="movie-item"
+                     onclick="searchPopular('Interstellar')">
+
+                    <img
+                    src="https://tse2.mm.bing.net/th/id/OIP.CgH9BuH7Y18dtgm4t2d2JAHaK-?r=0&cb=thfc1falcon4&rs=1&pid=ImgDetMain&o=7&rm=3"
+                    alt="Interstellar">
+
+                    <p color: white>Interstellar</p>
+
+                </div>
+
+                <!-- Inception -->
+                <div class="movie-item"
+                    onclick="searchPopular('Inception')">
+
+                    <img
+                    src="OIP.webp"
+                    alt="Inception">
+
+                    <p>Inception</p>
+
+                </div>
+
+                <!-- Avengers -->
+                <div class="movie-item"
+                     onclick="searchPopular('Avengers: Endgame')">
+
+                    <img
+                    src="https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg"
+                    alt="Avengers">
+
+                    <p>Avengers</p>
+
+                </div>
+
+                <!-- Joker -->
+                <div class="movie-item"
+                     onclick="searchPopular('Joker')">
+
+                    <img
+                    src="https://upload.wikimedia.org/wikipedia/en/e/e1/Joker_%282019_film%29_poster.jpg"
+                    alt="Joker">
+
+                    <p>Joker</p>
+
+                </div>
+
+                <!-- 3 Idiots -->
+                <div class="movie-item"
+                     onclick="searchPopular('3 Idiots')">
+
+                    <img
+                    src="https://upload.wikimedia.org/wikipedia/en/d/df/3_idiots_poster.jpg"
+                    alt="3 Idiots">
+
+                    <p>3 Idiots</p>
+
+                </div>
+
+            </div>
+        </div>
+        <div id="movieData">
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
